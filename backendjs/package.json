@@ -1,0 +1,29 @@
+{
+  "name": "vastraverse-backend-js",
+  "version": "1.0.0",
+  "description": "Backend API for VastraVerse - JavaScript Version",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ecommerce",
+    "api",
+    "express",
+    "mongodb"
+  ],
+  "author": "VastraVerse Team",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
